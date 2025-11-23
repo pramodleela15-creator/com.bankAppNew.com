@@ -1,0 +1,3 @@
+"username		",password,expectedResult
+"tomsmith	","SuperSecretPassword!	",success
+"invalid		",invalid12,failure

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-23T16:51:51 IST" name="AutomationSuite" finished-at="2025-11-23T16:52:27 IST" duration-ms="36490">
+    <groups>
+    </groups>
+    <test started-at="2025-11-23T16:51:51 IST" name="UI Tests" finished-at="2025-11-23T16:52:27 IST" duration-ms="36490">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@6b5894c8]" started-at="2025-11-23T16:51:51 IST" name="setup" finished-at="2025-11-23T16:51:56 IST" duration-ms="5744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginFailureTest()[pri:0, instance:tests.LoginTest@6b5894c8]" started-at="2025-11-23T16:51:57 IST" name="loginFailureTest" finished-at="2025-11-23T16:52:10 IST" duration-ms="13593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFailureTest -->
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@6b5894c8]" started-at="2025-11-23T16:52:10 IST" name="teardown" finished-at="2025-11-23T16:52:11 IST" duration-ms="330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginFailureTest status=SUCCESS method=LoginTest.loginFailureTest()[pri:0, instance:tests.LoginTest@6b5894c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@6b5894c8]" started-at="2025-11-23T16:52:11 IST" name="setup" finished-at="2025-11-23T16:52:12 IST" duration-ms="1589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginSuccessTest()[pri:0, instance:tests.LoginTest@6b5894c8]" started-at="2025-11-23T16:52:12 IST" name="loginSuccessTest" finished-at="2025-11-23T16:52:27 IST" duration-ms="14470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginSuccessTest -->
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@6b5894c8]" started-at="2025-11-23T16:52:27 IST" name="teardown" finished-at="2025-11-23T16:52:27 IST" duration-ms="293" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginSuccessTest status=SUCCESS method=LoginTest.loginSuccessTest()[pri:0, instance:tests.LoginTest@6b5894c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- UI Tests -->
+  </suite> <!-- AutomationSuite -->
+</testng-results>

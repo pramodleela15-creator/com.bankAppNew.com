@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite" verbose="1" parallel="false">
+
+    <!-- Listeners for Reporting -->
+    <listeners>
+        <!-- Extent + Logging Listener -->
+        <listener class-name="listeners.ExtentListener"/>
+    </listeners>
+
+    <test name="UI Tests">
+        <classes>
+            <!-- Your UI Test Class -->
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>
+
+
+
+
+
+

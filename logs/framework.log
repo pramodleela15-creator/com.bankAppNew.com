@@ -1,0 +1,98 @@
+2025-11-22 16:26:03 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 16:26:08 INFO  LoginTest - Browser launched successfully.
+2025-11-22 16:26:23 INFO  LoginTest - Performing login with valid credentials...
+2025-11-22 16:26:25 INFO  LoginTest - Success message: You logged into a secure area!
+×
+2025-11-22 16:26:25 INFO  LoginTest - Closing the browser...
+2025-11-22 16:26:26 INFO  LoginTest - Browser closed.
+2025-11-22 16:26:26 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 16:26:28 INFO  LoginTest - Browser launched successfully.
+2025-11-22 16:26:37 INFO  LoginTest - Performing login with invalid credentials...
+2025-11-22 16:26:39 INFO  LoginTest - Error message: Your username is invalid!
+×
+2025-11-22 16:26:39 INFO  LoginTest - Closing the browser...
+2025-11-22 16:26:40 INFO  LoginTest - Browser closed.
+2025-11-22 16:59:37 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 16:59:40 INFO  LoginTest - Browser launched successfully.
+2025-11-22 16:59:59 INFO  LoginTest - Performing login with valid credentials...
+2025-11-22 17:00:07 INFO  LoginTest - Success message: You logged into a secure area!
+×
+2025-11-22 17:00:08 INFO  LoginTest - Closing the browser...
+2025-11-22 17:00:08 INFO  LoginTest - Browser closed.
+2025-11-22 17:00:08 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 17:00:10 INFO  LoginTest - Browser launched successfully.
+2025-11-22 17:00:19 INFO  LoginTest - Performing login with invalid credentials...
+2025-11-22 17:00:20 INFO  LoginTest - Error message: Your username is invalid!
+×
+2025-11-22 17:00:21 INFO  LoginTest - Closing the browser...
+2025-11-22 17:00:21 INFO  LoginTest - Browser closed.
+2025-11-22 17:11:30 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 17:11:33 INFO  LoginTest - Browser launched successfully.
+2025-11-22 17:11:47 INFO  LoginTest - Performing login with valid credentials...
+2025-11-22 17:11:49 INFO  LoginTest - Success message: You logged into a secure area!
+×
+2025-11-22 17:11:50 INFO  LoginTest - Closing the browser...
+2025-11-22 17:11:50 INFO  LoginTest - Browser closed.
+2025-11-22 17:11:50 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 17:11:52 INFO  LoginTest - Browser launched successfully.
+2025-11-22 17:11:53 INFO  LoginTest - Performing login with invalid credentials...
+2025-11-22 17:12:08 INFO  LoginTest - Error message: Your username is invalid!
+×
+2025-11-22 17:12:08 INFO  LoginTest - Closing the browser...
+2025-11-22 17:12:08 INFO  LoginTest - Browser closed.
+2025-11-22 18:05:41 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 18:05:48 INFO  LoginTest - Browser launched successfully.
+2025-11-22 18:05:48 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Launched Successfully
+2025-11-22 18:05:52 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Navigated to login page
+2025-11-22 18:05:54 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Entered invalid credentials
+2025-11-22 18:05:54 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Error Message: Your username is invalid!
+×
+2025-11-22 18:05:54 INFO  LoginTest - Closing the browser...
+2025-11-22 18:05:54 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Closing the Browser
+2025-11-22 18:05:54 INFO  LoginTest - Browser closed.
+2025-11-22 18:05:54 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Closed
+2025-11-22 18:05:54 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 18:05:56 INFO  LoginTest - Browser launched successfully.
+2025-11-22 18:05:56 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Launched Successfully
+2025-11-22 18:05:59 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Navigated to login page
+2025-11-22 18:06:01 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Entered valid credentials
+2025-11-22 18:06:01 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Message: You logged into a secure area!
+×
+2025-11-22 18:06:01 INFO  LoginTest - Closing the browser...
+2025-11-22 18:06:01 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Closing the Browser
+2025-11-22 18:06:02 INFO  LoginTest - Browser closed.
+2025-11-22 18:06:02 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Closed
+2025-11-22 18:25:44 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 18:25:47 INFO  LoginTest - Browser launched successfully.
+2025-11-22 18:25:47 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Launched Successfully
+2025-11-22 18:25:54 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Navigated to login page
+2025-11-22 18:25:55 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Entered invalid credentials
+2025-11-22 18:25:55 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Error Message: Your username is invalid!
+×
+2025-11-22 18:25:55 INFO  LoginTest - Closing the browser...
+2025-11-22 18:25:55 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Closing the Browser
+2025-11-22 18:25:55 INFO  LoginTest - Browser closed.
+2025-11-22 18:25:55 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Closed
+2025-11-22 18:27:04 INFO  LoginTest - Launching Chrome Browser...
+2025-11-22 18:27:06 INFO  LoginTest - Browser launched successfully.
+2025-11-22 18:27:06 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Launched Successfully
+2025-11-22 18:27:11 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Navigated to login page
+2025-11-22 18:27:11 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Entered invalid credentials
+2025-11-22 18:27:12 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Error Message: Your username is invalid!
+×
+2025-11-22 18:27:12 INFO  LoginTest - Closing the browser...
+2025-11-22 18:27:12 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Closing the Browser
+2025-11-22 18:27:12 INFO  LoginTest - Browser closed.
+2025-11-22 18:27:12 WARN  LoginTest - Extent logging ignored (test not started yet). Message: Browser Closed
+2025-11-22 18:48:28 INFO  BaseTest - Driver initialized
+2025-11-22 18:48:33 INFO  BaseTest - Login success test passed
+2025-11-22 18:48:34 INFO  BaseTest - Driver closed
+2025-11-22 18:48:47 INFO  BaseTest - Driver initialized
+2025-11-22 18:48:53 INFO  BaseTest - Login failure test passed
+2025-11-22 18:48:53 INFO  BaseTest - Driver closed
+2025-11-22 18:49:30 INFO  BaseTest - Driver initialized
+2025-11-22 18:49:36 INFO  BaseTest - Login failure test passed
+2025-11-22 18:49:36 INFO  BaseTest - Driver closed
+2025-11-22 18:49:37 INFO  BaseTest - Driver initialized
+2025-11-22 18:49:44 INFO  BaseTest - Login success test passed
+2025-11-22 18:49:44 INFO  BaseTest - Driver closed
